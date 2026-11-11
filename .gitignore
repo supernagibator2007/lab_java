@@ -32,3 +32,6 @@ bin/
 .idea/
 *.iml
 *.class
+
+### lab 6 ###
+data
